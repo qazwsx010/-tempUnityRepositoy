@@ -1,0 +1,65 @@
+# ========== Unity generated folders ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Addressables / build cache
+[Bb]uildCache/
+
+# MemoryCaptures (Profiler)
+[Mm]emoryCaptures/
+
+# Asset meta data cache (optional)
+# GI Cache (lighting cache)
+[Gg]ICache/
+
+# ========== Visual Studio / Rider ==========
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Rider
+.idea/
+*.sln.iml
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== Logs ==========
+*.log
+
+# ========== Build outputs ==========
+*.apk
+*.aab
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+
+# ========== Unity specific ==========
+# Unity auto-generated crash reports
+sysinfo.txt
+
+# Addressables build artifacts
+*.addressables_content_state.bin
+
+# ========== Optional (if using Packages lock) ==========
+# Packages/packages-lock.json  (보통은 포함하는게 권장됨)
+
+# ========== If using URP/HDRP cache (optional) ==========
+Library/ShaderCache/
+Library/ArtifactDB/
