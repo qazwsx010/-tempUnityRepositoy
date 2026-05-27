@@ -15,6 +15,7 @@ public class PlayerInteractionSystem : MonoBehaviour
     public bool CanInteractWithCurrent => CurrentInteractable != null
                                        && CurrentInteractable.CanInteract(_toolHolder);
     public float HoldProgress => holdDuration > 0f ? Mathf.Clamp01(_holdTimer / holdDuration) : 0f;
+    public string BlockedHint => CurrentInteractable?.GetBlockedHint(_toolHolder) ?? "";
 
     private void Awake()
     {

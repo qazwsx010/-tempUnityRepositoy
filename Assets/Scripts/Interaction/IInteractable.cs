@@ -12,4 +12,7 @@ public interface IInteractable
 
     /// <summary>상호작용 실행</summary>
     void Interact();
+
+    /// <summary>상호작용 불가 상태일 때 표시할 안내 메시지. 표시 필요 없으면 빈 문자열 반환</summary>
+    string GetBlockedHint(PlayerToolHolder toolHolder);
 }
